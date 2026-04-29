@@ -1,0 +1,206 @@
+[data-theme="dark"] {
+  // layout
+
+  .ant-layout-header,
+  .ant-layout-content,
+  .ant-layout-sider {
+    background-color: var(--muted);
+    padding-inline: 10px;
+  }
+  .ant-layout-header {
+    margin: 10px;
+    margin-bottom: 0;
+    border-radius: 10px !important;
+  }
+  .ant-layout-content {
+    padding: 10px;
+    margin: 10px;
+    margin-bottom: 0;
+    border-top-left-radius: 10px !important;
+    border-top-right-radius: 10px !important;
+  }
+
+  // buttons
+
+  .ant-btn.ant-btn-primary {
+    background: var(--primary) !important;
+    border: none !important;
+  }
+
+  // menu
+  .ant-menu {
+    background-color: transparent !important;
+    border: none !important;
+  }
+  .ant-menu-item {
+    background: var(--elevated);
+    margin-top: 10px;
+    border: 1px solid var(--border--default);
+    color: var(--text--secondary);
+    box-shadow: var(--box-shadow);
+    transition: all 0.5s ease;
+  }
+  .ant-menu-item-selected {
+    transition: all 0.5s ease;
+    background: var(--secondary);
+    //margin-top: 20px;
+    margin-bottom: 20px;
+
+    .ant-menu-title-content,
+    .ant-menu-item-icon {
+      color: var(--text--primary) !important;
+    }
+  }
+
+  // statisticscard
+  .ant-card {
+    background-color: var(--elevated);
+    box-shadow: var(--box-shadow);
+  }
+  .ant-statistic-title {
+    color: var(--text--secondary) !important;
+  }
+
+  //datepicker
+  .ant-picker {
+    width: 100% !important;
+    background: var(--secondary);
+    box-shadow: var(--box-shadow);
+    &:hover {
+      border-color: var(--border--default) !important;
+    }
+  }
+  /* ====================================== */
+  /*        Ant Design Input Base Style    */
+  /* ====================================== */
+
+  .ant-input,
+  .ant-input-affix-wrapper,
+  .ant-input-number,
+  .ant-input-password {
+    background: var(--secondary) !important;
+    width: 100%;
+  }
+
+  /* ====================================== */
+  /*            Chrome Autofill Fix         */
+  /* ====================================== */
+
+  input:-webkit-autofill,
+  input:-webkit-autofill:focus,
+  .ant-input-affix-wrapper input:-webkit-autofill,
+  .ant-input-affix-wrapper input:-webkit-autofill:focus {
+    -webkit-box-shadow: 0 0 0 1000px var(--secondary) inset !important;
+    box-shadow: 0 0 0 1000px var(--secondary) inset !important;
+
+    -webkit-text-fill-color: var(--text--primary) !important;
+    caret-color: var(--text--primary) !important;
+
+    transition: background-color 9999s ease-in-out 0s;
+  }
+
+  /* ====================================== */
+  /*              ERROR STATE               */
+  /* ====================================== */
+
+  /* Normal input error background */
+  .ant-input.ant-input-status-error,
+  .ant-input.ant-input-status-error:focus,
+  .ant-input.ant-input-status-error.ant-input-focused {
+    background: var(--danger--surface) !important;
+    color: var(--danger--content) !important;
+  }
+
+  /* Password / Affix wrapper error background */
+  .ant-input-affix-wrapper.ant-input-affix-wrapper-status-error,
+  .ant-input-affix-wrapper.ant-input-affix-wrapper-status-error:focus,
+  .ant-input-affix-wrapper.ant-input-affix-wrapper-status-error.ant-input-affix-wrapper-focused {
+    background: var(--danger--surface) !important;
+    color: var(--danger--content) !important;
+  }
+
+  /* ====================================== */
+  /*              Full Width Fix            */
+  /* ====================================== */
+
+  .form .ant-input,
+  .form .ant-input-number,
+  .form .ant-input-password,
+  .ant-input-affix-wrapper {
+    width: 100% !important;
+  }
+  /* ====================================== */
+  /*                TABLE                   */
+  /* ====================================== */
+
+  .ant-table {
+    background: transparent;
+    box-shadow: var(--box-shadow);
+  }
+
+  /* The real horizontal scroll container */
+  .ant-table-content {
+    overflow-x: auto !important;
+    scrollbar-width: thin; /* Firefox */
+  }
+
+  /* Chrome, Edge, Safari */
+  .ant-table-content::-webkit-scrollbar {
+    height: 6px;
+  }
+
+  .ant-table-content::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  .ant-table-content::-webkit-scrollbar-thumb {
+    background: transparent; /* keep invisible like your design */
+    border-radius: 10px;
+  }
+
+  /* ====================================== */
+  /*              TABLE HEADER              */
+  /* ====================================== */
+
+  .ant-table-thead > tr > th {
+    background: var(--elevated) !important;
+    border-bottom: 2px solid var(--border--default) !important;
+    color: var(--text--primary);
+  }
+
+  /* ====================================== */
+  /*              TABLE BODY                */
+  /* ====================================== */
+
+  .ant-table-tbody > tr > td {
+    background: var(--elevated--secondary) !important;
+    border-bottom: 1px solid var(--border--default) !important;
+  }
+
+  .ant-table-tbody > tr > td:hover {
+    background: var(--muted) !important;
+  }
+  .ant-pagination-item {
+    background: var(--secondary) !important;
+    border-color: var(--border--default) !important;
+  }
+
+  .ant-empty-image svg path {
+    fill: var(--elevated);
+  }
+  //
+  .ant-modal-container {
+    background: var(--muted);
+  }
+
+  //select
+  .ant-select {
+    width: 100% !important;
+    background: var(--secondary);
+  }
+
+  //collapse
+  .ant-collapse-header {
+    align-items: center !important;
+  }
+}

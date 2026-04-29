@@ -1,0 +1,38 @@
+.languageSwitcher {
+    &.navbar {
+        .ant-select {
+
+            .ant-select-selector {
+                background-color: rgba(255, 255, 255, 0.251) !important;
+                color: white;
+                border: none;
+
+                &:hover {
+                    background-color: rgba(255, 255, 255, 0.189) !important;
+                }
+            }
+
+            .anticon {
+                color: white;
+            }
+        }
+    }
+
+    &.sidebarMobile {
+        .ant-select {
+            .ant-select-selector {
+                background-color: #fc8019 !important;
+                color: white;
+                border: none;
+
+                &:hover {
+                    background-color: #fc7f19d2 !important;
+                }
+            }
+            .anticon {
+                color: white;
+            }
+        }
+    }
+
+}

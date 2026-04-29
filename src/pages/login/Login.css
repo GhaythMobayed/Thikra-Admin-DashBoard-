@@ -1,0 +1,294 @@
+@import url("https://fonts.googleapis.com/css2?family=Lobster&display=swap");
+[data-theme=dark] .ant-layout-header,
+[data-theme=dark] .ant-layout-content,
+[data-theme=dark] .ant-layout-sider {
+  background-color: var(--muted);
+  padding-inline: 10px;
+}
+[data-theme=dark] .ant-layout-header {
+  margin: 10px;
+  margin-bottom: 0;
+  border-radius: 10px !important;
+}
+[data-theme=dark] .ant-layout-content {
+  padding: 10px;
+  margin: 10px;
+  margin-bottom: 0;
+  border-top-left-radius: 10px !important;
+  border-top-right-radius: 10px !important;
+}
+[data-theme=dark] .ant-btn.ant-btn-primary {
+  background: var(--primary) !important;
+  border: none !important;
+}
+[data-theme=dark] .ant-menu {
+  background-color: transparent !important;
+  border: none !important;
+}
+[data-theme=dark] .ant-menu-item {
+  background: var(--elevated);
+  margin-top: 10px;
+  border: 1px solid var(--border--default);
+  color: var(--text--secondary);
+  box-shadow: var(--box-shadow);
+  transition: all 0.5s ease;
+}
+[data-theme=dark] .ant-menu-item-selected {
+  transition: all 0.5s ease;
+  background: var(--secondary);
+  margin-bottom: 20px;
+}
+[data-theme=dark] .ant-menu-item-selected .ant-menu-title-content,
+[data-theme=dark] .ant-menu-item-selected .ant-menu-item-icon {
+  color: var(--text--primary) !important;
+}
+[data-theme=dark] .ant-card {
+  background-color: var(--elevated);
+  box-shadow: var(--box-shadow);
+}
+[data-theme=dark] .ant-statistic-title {
+  color: var(--text--secondary) !important;
+}
+[data-theme=dark] .ant-picker {
+  width: 100% !important;
+  background: var(--secondary);
+  box-shadow: var(--box-shadow);
+}
+[data-theme=dark] .ant-picker:hover {
+  border-color: var(--border--default) !important;
+}
+[data-theme=dark] {
+  /* ====================================== */
+  /*        Ant Design Input Base Style    */
+  /* ====================================== */
+}
+[data-theme=dark] .ant-input,
+[data-theme=dark] .ant-input-affix-wrapper,
+[data-theme=dark] .ant-input-number,
+[data-theme=dark] .ant-input-password {
+  background: var(--secondary) !important;
+  width: 100%;
+}
+[data-theme=dark] {
+  /* ====================================== */
+  /*            Chrome Autofill Fix         */
+  /* ====================================== */
+}
+[data-theme=dark] input:-webkit-autofill,
+[data-theme=dark] input:-webkit-autofill:focus,
+[data-theme=dark] .ant-input-affix-wrapper input:-webkit-autofill,
+[data-theme=dark] .ant-input-affix-wrapper input:-webkit-autofill:focus {
+  box-shadow: 0 0 0 1000px var(--secondary) inset !important;
+  -webkit-text-fill-color: var(--text--primary) !important;
+  caret-color: var(--text--primary) !important;
+  -webkit-transition: background-color 9999s ease-in-out 0s;
+  transition: background-color 9999s ease-in-out 0s;
+}
+[data-theme=dark] {
+  /* ====================================== */
+  /*              ERROR STATE               */
+  /* ====================================== */
+  /* Normal input error background */
+}
+[data-theme=dark] .ant-input.ant-input-status-error,
+[data-theme=dark] .ant-input.ant-input-status-error:focus,
+[data-theme=dark] .ant-input.ant-input-status-error.ant-input-focused {
+  background: var(--danger--surface) !important;
+  color: var(--danger--content) !important;
+}
+[data-theme=dark] {
+  /* Password / Affix wrapper error background */
+}
+[data-theme=dark] .ant-input-affix-wrapper.ant-input-affix-wrapper-status-error,
+[data-theme=dark] .ant-input-affix-wrapper.ant-input-affix-wrapper-status-error:focus,
+[data-theme=dark] .ant-input-affix-wrapper.ant-input-affix-wrapper-status-error.ant-input-affix-wrapper-focused {
+  background: var(--danger--surface) !important;
+  color: var(--danger--content) !important;
+}
+[data-theme=dark] {
+  /* ====================================== */
+  /*              Full Width Fix            */
+  /* ====================================== */
+}
+[data-theme=dark] .form .ant-input,
+[data-theme=dark] .form .ant-input-number,
+[data-theme=dark] .form .ant-input-password,
+[data-theme=dark] .ant-input-affix-wrapper {
+  width: 100% !important;
+}
+[data-theme=dark] {
+  /* ====================================== */
+  /*                TABLE                   */
+  /* ====================================== */
+}
+[data-theme=dark] .ant-table {
+  background: transparent;
+  box-shadow: var(--box-shadow);
+}
+[data-theme=dark] {
+  /* The real horizontal scroll container */
+}
+[data-theme=dark] .ant-table-content {
+  overflow-x: auto !important;
+  scrollbar-width: thin; /* Firefox */
+}
+[data-theme=dark] {
+  /* Chrome, Edge, Safari */
+}
+[data-theme=dark] .ant-table-content::-webkit-scrollbar {
+  height: 6px;
+}
+[data-theme=dark] .ant-table-content::-webkit-scrollbar-track {
+  background: transparent;
+}
+[data-theme=dark] .ant-table-content::-webkit-scrollbar-thumb {
+  background: transparent; /* keep invisible like your design */
+  border-radius: 10px;
+}
+[data-theme=dark] {
+  /* ====================================== */
+  /*              TABLE HEADER              */
+  /* ====================================== */
+}
+[data-theme=dark] .ant-table-thead > tr > th {
+  background: var(--elevated) !important;
+  border-bottom: 2px solid var(--border--default) !important;
+  color: var(--text--primary);
+}
+[data-theme=dark] {
+  /* ====================================== */
+  /*              TABLE BODY                */
+  /* ====================================== */
+}
+[data-theme=dark] .ant-table-tbody > tr > td {
+  background: var(--elevated--secondary) !important;
+  border-bottom: 1px solid var(--border--default) !important;
+}
+[data-theme=dark] .ant-table-tbody > tr > td:hover {
+  background: var(--muted) !important;
+}
+[data-theme=dark] .ant-pagination-item {
+  background: var(--secondary) !important;
+  border-color: var(--border--default) !important;
+}
+[data-theme=dark] .ant-empty-image svg path {
+  fill: var(--elevated);
+}
+[data-theme=dark] .ant-modal-container {
+  background: var(--muted);
+}
+[data-theme=dark] .ant-select {
+  width: 100% !important;
+  background: var(--secondary);
+}
+[data-theme=dark] .ant-collapse-header {
+  align-items: center !important;
+}
+
+:root * {
+  box-sizing: border-box;
+}
+:root {
+  --primary: linear-gradient(45deg, #1bacc0 30%, #f58421 60%, #c10a35 100%);
+  --secondary: linear-gradient(0deg, #191919, #474747);
+  --default: #00030a;
+  --muted: #0b0d14;
+  --elevated: #14171d;
+  --elevated--secondary: #1d2029;
+  --text--primary: #ffffff;
+  --text--secondary: #cccece;
+  --text--tertiary: #3b3d43;
+  --border--default: #3e4044;
+  --danger--surface: #140e14;
+  --danger--content: #ff8f8f;
+  --blue--surface: #1badc02a;
+  --blue--content: #1bacc0;
+  --box-shadow: 0 4px 8px rgba(0, 0, 0, 0.75), 0 20px 50px rgba(0, 0, 0, 0.65);
+}
+:root h1,
+:root h2,
+:root h3,
+:root h4,
+:root h5,
+:root h6 {
+  color: var(--text--primary);
+}
+
+.login-col {
+  background-color: var(--muted);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.login-col .login-form-containter {
+  margin: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  flex-direction: column;
+  padding: 2rem;
+  background-color: var(--elevated);
+  box-shadow: var(--box-shadow);
+}
+.login-col .login-form-containter .login-header {
+  text-align: center;
+  color: var(--text--secondary);
+  margin-bottom: 2rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-wrap: nowrap;
+}
+
+.login-image-col {
+  background: var(--default);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.login-image-col .login-image-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 4rem;
+  cursor: pointer;
+  font-weight: 600;
+  font-family: "Lobster", sans-serif;
+  background: var(--primary);
+  border-radius: 50%;
+  width: 55vh;
+  height: 55vh;
+  color: var(--text--primary);
+}
+@media (min-width: 0) {
+  .login-image-col .login-image-container {
+    max-width: 100%;
+  }
+}
+@media (min-width: 576px) {
+  .login-image-col .login-image-container {
+    max-width: 100%;
+  }
+}
+@media (min-width: 768px) {
+  .login-image-col .login-image-container {
+    max-width: 400px;
+  }
+}
+@media (min-width: 992px) {
+  .login-image-col .login-image-container {
+    max-width: 400px;
+  }
+}
+@media (min-width: 1200px) {
+  .login-image-col .login-image-container {
+    max-width: 800px;
+  }
+}
+@media (min-width: 1600px) {
+  .login-image-col .login-image-container {
+    max-width: 800px;
+  }
+}/*# sourceMappingURL=Login.css.map */

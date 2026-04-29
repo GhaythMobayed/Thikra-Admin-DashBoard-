@@ -1,0 +1,605 @@
+{
+  "common": {
+    "loading": "جارٍ التحميل...",
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "delete": "حذف",
+    "edit": "تعديل",
+    "add": "إضافة",
+    "search": "بحث",
+    "filter": "تصفية",
+    "clear": "مسح",
+    "submit": "إرسال",
+    "back": "عودة",
+    "next": "التالي",
+    "previous": "السابق",
+    "close": "إغلاق",
+    "confirm": "تأكيد",
+    "yes": "نعم",
+    "no": "لا",
+    "ok": "موافق",
+    "error": "خطأ",
+    "success": "نجاح",
+    "warning": "تحذير",
+    "info": "معلومات",
+    "pleaseSelect": "يرجى الاختيار",
+    "deleting": "جارٍ الحذف...",
+    "actions": "الإجراءات",
+    "messages": {
+      "error": "حدث خطأ ما",
+      "success": "تم بنجاح"
+    }
+  },
+  "sidebar": {
+    "dashboard": "لوحة التحكم",
+    "events": "الفعاليات",
+    "event-media-print-requests": "طلبات طباعة الوسائط للفعاليات",
+    "notification": "الإشعارات",
+    "faq": "الأسئلة الشائعة",
+    "tickets": "التذاكر",
+    "interests": "الاهتمامات",
+    "price-package": "باقات الأسعار",
+    "withdraw-requests": "طلبات السحب",
+    "payments": "المدفوعات",
+    "admins": "المشرفين",
+    "roles": "الصلاحيات",
+    "languages": "اللغات"
+  },
+  "title": "ذكرى",
+  "actions": {
+    "viewDetails": "عرض التفاصيل",
+    "edit": "تعديل",
+    "changeStatus": "تغيير الحالة",
+    "send": "إرسال",
+    "delete": "حذف",
+    "archive": "أرشفة",
+    "cancel": "إلغاء",
+    "apply": "تطبيق",
+    "nextStatus": "الحالة التالية",
+    "reset": "إعادة تعيين",
+    "copyClientID": "نسخ معرف العميل",
+    "copyPaymentID": "نسخ معرف الدفع",
+    "copyEventID": "نسخ معرف الحدث",
+    "coped": "تم النسخ",
+    "recipientsCount": "عدد المستلمين"
+  },
+  "auth": {
+    "welcomeBack": "مرحباً بعودتك👋",
+    "signInMessage": "يرجى تسجيل الدخول للوصول للتطبيق",
+    "login": "تسجيل الدخول",
+    "logout": "تسجيل الخروج",
+    "emailOrUsername": "البريد الإلكتروني أو اسم المستخدم",
+    "emailOrUsernamePlaceholder": "أدخل بريدك الإلكتروني أو اسم المستخدم",
+    "emailOrUsernameError": "يرجى إدخال البريد الإلكتروني أو اسم المستخدم",
+    "password": "كلمة المرور",
+    "passwordPlaceholder": "أدخل كلمة المرور",
+    "passwordError": "يرجى إدخال كلمة المرور",
+    "createAccount": "إنشاء حساب",
+    "forgotPassword": "نسيت كلمة المرور؟",
+    "rememberMe": "تذكرني",
+    "loginSuccess": "تم تسجيل الدخول بنجاح",
+    "loginError": "فشل تسجيل الدخول",
+    "invalidCredentials": "البريد الإلكتروني/اسم المستخدم أو كلمة المرور غير صحيحة"
+  },
+  "languages": {
+    "english": "الإنجليزية",
+    "arabic": "العربية",
+    "spanish": "الإسبانية",
+    "french": "الفرنسية"
+  },
+  "modals": {
+    "title": "العنوان",
+    "create": "إنشاء",
+    "update": "تحديث",
+    "descriptions": "الوصف",
+    "order": "الترتيب",
+    "price": "السعر",
+    "priceDiscount": "خصم السعر",
+    "hasDiscount": "يوجد خصم",
+    "popular": "شائع",
+    "next": "التالي",
+    "previous": "السابق",
+    "uploadPicture": "رفع صورة",
+    "uploadVideo": "رفع فيديو",
+    "cancel": "إلغاء",
+    "save": "حفظ",
+    "name": "الاسم",
+    "guestLimit": "حد الضيوف",
+    "shotsLimit": "حد الصور"
+  },
+  "events": {
+    "title": "الفعاليات",
+    "table": {
+      "name": "الاسم",
+      "startDateTime": "تاريخ ووقت البداية",
+      "endDateTime": "تاريخ ووقت النهاية",
+      "price": "السعر",
+      "status": "الحالة",
+      "actions": "الإجراءات"
+    },
+    "filters": {
+      "status": "الحالة",
+      "clientId": "معرف العميل",
+      "search": "البحث باسم الحدث",
+      "startDateFrom": "تاريخ البداية من",
+      "startDateTo": "تاريخ البداية إلى"
+    },
+    "statusOptions": {
+      "draft": "مسودة",
+      "active": "نشط",
+      "finished": "منتهي",
+      "archived": "مؤرشف"
+    },
+    "viewModal": {
+      "title": "تفاصيل الحدث",
+      "labels": {
+        "eventName": "اسم الحدث",
+        "status": "الحالة",
+        "startDate": "تاريخ البداية",
+        "endDate": "تاريخ النهاية",
+        "clientName": "اسم العميل",
+        "clientEmail": "البريد الإلكتروني للعميل",
+        "createdAt": "تاريخ الإنشاء",
+        "updatedAt": "تاريخ التحديث",
+        "totalGuests": "إجمالي الضيوف",
+        "totalMedia": "إجمالي الوسائط",
+        "totalMessages": "إجمالي الرسائل",
+        "totalGifts": "إجمالي الهدايا",
+        "giftAmount": "مبلغ الهدية",
+        "galleryUploadAllowed": "السماح برفع الصور",
+        "shortVideoAllowed": "السماح بالفيديو القصير",
+        "shortVideoDuration": "مدة الفيديو القصير",
+        "autoDeleteAfter": "الحذف التلقائي بعد"
+      },
+      "values": {
+        "yes": "نعم",
+        "no": "لا",
+        "seconds": "ثواني",
+        "hours": "ساعات"
+      }
+    },
+    "changeStatusModal": {
+      "title": "تغيير الحالة",
+      "save": "حفظ"
+    }
+  },
+  "eventMediaPrintRequest": {
+    "title": "طلبات طباعة وسائط الحدث",
+    "cancelConfirm": "هل أنت متأكد أنك تريد إلغاء طلب الطباعة هذا؟",
+    "confirmChange": "هل أنت متأكد أنك تريد تغيير الحالة ({{current}}) إلى الخطوة التالية ({{next}})؟",
+    "filters": {
+      "status": "الحالة",
+      "eventId": "معرف الحدث",
+      "clientId": "معرف العميل",
+      "pending": "قيد الانتظار",
+      "approved": "تمت الموافقة",
+      "rejected": "مرفوض"
+    },
+    "table": {
+      "event": "الحدث",
+      "client": "العميل",
+      "status": "الحالة",
+      "numberOfPhotos": "عدد الصور",
+      "createdAt": "تاريخ الإنشاء",
+      "actions": "الإجراءات",
+      "view": "عرض",
+      "edit": "تعديل"
+    },
+    "showDetailsModal": {
+      "showDetails": "تفاصيل طلب الطباعة",
+      "status": "الحالة",
+      "numberOfPhotos": "عدد الصور",
+      "allPhotos": "جميع الصور",
+      "deliveryAddress": "عنوان التسليم",
+      "deliveryPhone": "هاتف التسليم",
+      "deliveryNotes": "ملاحظات التسليم",
+      "clientNotes": "ملاحظات العميل",
+      "adminNotes": "ملاحظات الإدارة",
+      "printingCost": "تكلفة الطباعة",
+      "deliveryCost": "تكلفة التسليم",
+      "totalCost": "إجمالي التكلفة",
+      "createdAt": "تاريخ الإنشاء",
+      "updatedAt": "تاريخ التحديث",
+      "selectedMedias": "الوسائط المختارة",
+      "yes": "نعم",
+      "no": "لا",
+      "download": "تحميل جميع الصور"
+    },
+    "status": {
+      "pending": "قيد الانتظار",
+      "processing": "قيد المعالجة",
+      "printed": "تمت الطباعة",
+      "shipped": "تم الشحن",
+      "delivered": "تم التسليم",
+      "completed": "مكتمل",
+      "cancelled": "ملغى"
+    }
+  },
+  "interests": {
+    "interestsList": "قائمة الاهتمامات",
+    "searchByName": "البحث بالاسم",
+    "addNewInterest": "إضافة اهتمام جديد",
+    "editInterest": "تعديل الاهتمام",
+    "deleteInterest": "حذف الاهتمام",
+    "deleteConfirm": "هل أنت متأكد أنك تريد حذف هذا الاهتمام؟",
+    "deleteSuccess": "تم حذف الاهتمام بنجاح",
+    "updateSuccess": "تم تحديث الاهتمام بنجاح",
+    "createSuccess": "تم إنشاء الاهتمام بنجاح",
+    "uploadPicture": "رفع صورة",
+    "updatePicture": "تحديث الصورة"
+  },
+  "pricePackages": {
+    "title": "باقات الأسعار",
+    "addNewPricePackage": "إضافة باقة أسعار جديدة",
+    "searchPlaceholder": "البحث بالاسم",
+    "table": {
+      "name": "الاسم",
+      "description": "الوصف",
+      "limits": "الحدود",
+      "guests": "عدد الضيوف",
+      "shots": "عدد الجلسات",
+      "price": "السعر",
+      "status": "الحالة",
+      "createdAt": "تاريخ الإنشاء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "editModal": {
+      "addButton": "إضافة باقة أسعار جديدة",
+      "createTitle": "إضافة باقة أسعار",
+      "editTitle": "تعديل باقة الأسعار",
+      "fields": {
+        "name": "الاسم",
+        "description": "الوصف",
+        "guestLimit": "حد الضيوف",
+        "shotsLimit": "حد الجلسات",
+        "price": "السعر",
+        "isActive": "نشط"
+      },
+      "actions": {
+        "create": "إنشاء",
+        "update": "تحديث"
+      }
+    }
+  },
+  "faq": {
+    "faqList": "قائمة الأسئلة الشائعة",
+    "addNewFaq": "إضافة سؤال جديد",
+    "editFaq": "تعديل السؤال",
+    "question": "السؤال",
+    "answer": "الإجابة",
+    "deleteConfirm": "هل أنت متأكد من حذف هذا السؤال؟",
+    "deleteSuccess": "تم حذف السؤال بنجاح",
+    "updateSuccess": "تم تحديث السؤال بنجاح",
+    "createSuccess": "تم إنشاء السؤال بنجاح"
+  },
+  "tickets": {
+    "tickets": "التذاكر",
+    "ticket": "تذكرة",
+    "client": "العميل",
+    "createdAt": "تاريخ الإنشاء",
+    "title": "العنوان",
+    "description": "الوصف",
+    "reply": "الرد",
+    "status": "الحالة",
+    "media": "الوسائط",
+    "actions": "الإجراءات",
+    "edit": "تعديل",
+    "closed": "مغلقة",
+    "open": "مفتوحة",
+    "inProgress": "قيد المعالجة",
+    "update": "تحديث",
+    "updateTicket": "تحديث التذكرة",
+    "updatedAt": "تاريخ التحديث",
+    "orderId": "رقم الطلب",
+    "type": "النوع",
+    "issueType": "نوع المشكلة",
+    "viewTicketDetails": "عرض تفاصيل التذكرة",
+    "close": "إغلاق",
+    "copiedToClipboard": "تم النسخ إلى الحافظة",
+    "suggestion": "اقتراح",
+    "complaint": "شكوى",
+    "inquiry": "استفسار",
+    "missingItem": "عنصر مفقود",
+    "wrongItem": "عنصر خاطئ",
+    "lateDelivery": "تأخر التسليم",
+    "poorPacking": "تغليف سيء",
+    "wrongPrice": "سعر خاطئ",
+    "other": "أخرى",
+    "filterByClient": "تصفية حسب العميل",
+    "filterByStatus": "تصفية حسب الحالة",
+    "filterByType": "تصفية حسب النوع",
+    "allStatus": "جميع الحالات",
+    "allTypes": "جميع الأنواع"
+  },
+  "notificationCampaigns": {
+    "title": "حملات الإشعارات",
+    "status": "الحالة",
+    "statuses": {
+      "draft": "مسودة",
+      "scheduled": "مجدولة",
+      "sent": "مرسلة",
+      "cancelled": "ملغاة",
+      "archived": "مؤرشفة"
+    },
+    "dietaryPreferencesValues": {
+      "client": "عميل",
+      "admin": "مدير"
+    },
+    "confirm": {
+      "send": "هل أنت متأكد من إرسال هذه الحملة؟",
+      "archive": "هل أنت متأكد من أرشفة هذه الحملة؟",
+      "cancel": "هل أنت متأكد من إلغاء هذه الحملة؟",
+      "delete": "لا يمكن التراجع عن هذا الإجراء. هل تريد حذف هذه الحملة؟"
+    },
+    "editModal": {
+      "title": "تعديل الإشعار"
+    },
+    "addModal": {
+      "addButton": "إضافة إشعار",
+      "modalTitle": "إضافة حملة إشعارات جديدة",
+      "createSuccess": "تم إنشاء حملة الإشعارات بنجاح"
+    },
+    "fields": {
+      "title": "العنوان",
+      "body": "المحتوى",
+      "targetingType": "نوع الاستهداف",
+      "city": "المدينة",
+      "totalRecipients": "إجمالي المستلمين",
+      "latitude": "خط العرض",
+      "longitude": "خط الطول",
+      "radius": "نصف القطر (كم)",
+      "dietaryPreferences": "التفضيلات الغذائية",
+      "inactiveDays": "أيام عدم النشاط",
+      "scheduledAt": "موعد الجدولة",
+      "status": "الحالة",
+      "createdAt": "تاريخ الإنشاء"
+    },
+    "placeholders": {
+      "title": "عنوان الإشعار",
+      "body": "نص الإشعار",
+      "city": "اختياري",
+      "latitude": "أدخل خط العرض",
+      "longitude": "أدخل خط الطول",
+      "radius": "أدخل نصف القطر",
+      "dietaryPreferences": "اختر التفضيلات الغذائية",
+      "inactiveDays": "عدد أيام عدم النشاط"
+    },
+    "targetingTypes": {
+      "all_users": "جميع المستخدمين",
+      "targeted": "مستهدف"
+    }
+  },
+  "withdrawRequests": {
+    "title": "طلبات السحب",
+    "viewWithdrawRequest": "تفاصيل طلب السحب",
+    "filters": {
+      "status": "الحالة",
+      "searchClientId": "البحث برقم العميل"
+    },
+    "table": {
+      "clientId": "رقم العميل",
+      "clientName": "اسم العميل",
+      "amount": "المبلغ",
+      "status": "الحالة",
+      "clientNotes": "ملاحظات العميل",
+      "adminNotes": "ملاحظات المدير",
+      "createdAt": "تاريخ الإنشاء",
+      "updatedAt": "تاريخ التحديث",
+      "completedAt": "تاريخ الإكمال",
+      "actions": "الإجراءات"
+    },
+    "fields": {
+      "id": "رقم طلب السحب",
+      "clientName": "اسم العميل",
+      "status": "الحالة",
+      "amount": "المبلغ",
+      "clientNotes": "ملاحظات العميل",
+      "adminNotes": "ملاحظات المدير",
+      "completedAt": "تاريخ الإكمال",
+      "createdAt": "تاريخ الإنشاء",
+      "updatedAt": "تاريخ التحديث"
+    },
+    "status": {
+      "active": "نشط",
+      "Inactive": "غير نشط"
+    }
+  },
+  "payments": {
+    "title": "المدفوعات",
+    "table": {
+      "id": "الرقم",
+      "status": "الحالة",
+      "method": "طريقة الدفع",
+      "amount": "المبلغ",
+      "paidAt": "تاريخ الدفع",
+      "createdAt": "تاريخ الإنشاء",
+      "actions": "الإجراءات"
+    },
+    "filter": "تصفية",
+    "filters": {
+      "clientId": "رقم العميل",
+      "eventId": "رقم الفعالية",
+      "status": "الحالة",
+      "method": "طريقة الدفع",
+      "type": "النوع",
+      "search": "رقم الدفع / Telr / آخر 4 أرقام البطاقة",
+      "dateFrom": "من تاريخ",
+      "dateTo": "إلى تاريخ"
+    },
+    "status": {
+      "pending": "قيد الانتظار",
+      "authorized": "مصرح به",
+      "paid": "مدفوع",
+      "declined": "مرفوض",
+      "cancelled": "ملغي",
+      "failed": "فشل",
+      "refunded": "مسترجع"
+    },
+    "method": {
+      "credit_card": "بطاقة ائتمان",
+      "debit_card": "بطاقة مدين",
+      "cash": "نقدي",
+      "wallet": "محفظة"
+    },
+    "type": {
+      "subscription": "اشتراك",
+      "gift": "هدية"
+    }
+  },
+  "profile": {
+    "profile": "الملف الشخصي",
+    "profilePicture": "الصورة الشخصية",
+    "basicInfo": "المعلومات الأساسية",
+    "updatePicture": "تحديث الصورة",
+    "addPicture": "رفع صورة",
+    "name": "الاسم",
+    "userName": "اسم المستخدم",
+    "email": "البريد الإلكتروني",
+    "save": "حفظ",
+    "changePassword": "تغيير كلمة المرور",
+    "currentPassword": "كلمة المرور الحالية",
+    "newPassword": "كلمة المرور الجديدة",
+    "updateSuccess": "تم تحديث الملف الشخصي بنجاح",
+    "passwordUpdateSuccess": "تم تحديث كلمة المرور بنجاح"
+  },
+  "admins": {
+    "editAdmin": "تعديل",
+    "role": "الدور",
+    "admins": "المديرين",
+    "adminsList": "قائمة المديرين",
+    "addNewAdmin": "إضافة مدير جديد",
+    "createSuccess": "تم إنشاء المدير بنجاح",
+    "deleteSuccess": "تم حذف المدير بنجاح",
+    "name": "الاسم",
+    "userName": "اسم المستخدم",
+    "email": "البريد الإلكتروني",
+    "password": "كلمة المرور",
+    "deleteAdmin": "حذف المدير",
+    "deleteConfirm": "هل أنت متأكد من حذف هذا المدير؟"
+  },
+  "roles": {
+    "rolesList": "قائمة الصلاحيات",
+    "noRoles": "لا توجد صلاحيات",
+    "addNewRole": "إضافة صلاحية جديدة",
+    "editRole": "تعديل الصلاحية",
+    "name": "الاسم",
+    "permissions": "الأذونات",
+    "selectPermissions": "اختر الأذونات",
+    "noPermissions": "لا توجد أذونات",
+    "status": "الحالة",
+    "active": "نشط",
+    "deactivate": "إلغاء التنشيط"
+  },
+  "languagesPage": {
+    "languagesList": "قائمة اللغات",
+    "addNewLanguage": "إضافة لغة جديدة",
+    "editLanguage": "تعديل اللغة",
+    "deleteConfirm": "هل أنت متأكد من حذف هذه اللغة؟",
+    "name": "الاسم",
+    "code": "الكود",
+    "direction": "الاتجاه",
+    "rtl": "من اليمين إلى اليسار",
+    "ltr": "من اليسار إلى اليمين",
+    "deleteSuccess": "تم حذف اللغة بنجاح",
+    "updateSuccess": "تم تحديث اللغة بنجاح",
+    "createSuccess": "تم إنشاء اللغة بنجاح"
+  },
+  "permissions": {
+    "admin": {
+      "list": "عرض قائمة المديرين",
+      "create": "إنشاء مدير",
+      "update": "تحديث مدير",
+      "delete": "حذف مدير"
+    },
+    "role": {
+      "list": "عرض قائمة الصلاحيات",
+      "create": "إنشاء صلاحية",
+      "update": "تحديث صلاحية",
+      "change_status": "تغيير حالة الصلاحية"
+    },
+    "client": {
+      "list": "عرض قائمة العملاء"
+    },
+    "order": {
+      "list": "عرض قائمة الطلبات",
+      "get": "عرض تفاصيل الطلب"
+    },
+    "invoice": {
+      "list": "عرض قائمة الفواتير"
+    },
+    "coupon": {
+      "list": "عرض قائمة القسائم",
+      "create": "إنشاء قسيمة"
+    },
+    "ticket": {
+      "list": "عرض قائمة التذاكر",
+      "update": "تحديث تذكرة"
+    },
+    "faq": {
+      "list": "عرض قائمة الأسئلة الشائعة",
+      "get": "عرض تفاصيل السؤال الشائع",
+      "create": "إنشاء سؤال شائع",
+      "update": "تحديث سؤال شائع",
+      "delete": "حذف سؤال شائع"
+    },
+    "language": {
+      "list": "عرض قائمة اللغات",
+      "create": "إنشاء لغة",
+      "update": "تحديث لغة",
+      "delete": "حذف لغة"
+    },
+    "media": {
+      "pending_dish_videos": "فيديوهات الأطباق المعلقة",
+      "change_status": "تغيير حالة الوسائط"
+    },
+    "translation": {
+      "list": "عرض قائمة الترجمات",
+      "update": "تحديث ترجمة"
+    },
+    "interest": {
+      "list": "عرض الاهتمامات",
+      "create": "إنشاء اهتمام",
+      "update": "تحديث اهتمام",
+      "delete": "حذف اهتمام"
+    },
+    "price_package": {
+      "list": "عرض باقات الأسعار",
+      "get": "عرض تفاصيل باقة الأسعار",
+      "create": "إنشاء باقة أسعار",
+      "update": "تحديث باقة أسعار",
+      "delete": "حذف باقة أسعار"
+    },
+    "event": {
+      "list": "عرض الفعاليات",
+      "get": "عرض تفاصيل الفعالية",
+      "change_status": "تغيير حالة الفعالية"
+    },
+    "payment": {
+      "list": "عرض المدفوعات",
+      "get": "عرض تفاصيل الدفع",
+      "change_status": "تغيير حالة الدفع"
+    },
+    "withdraw_request": {
+      "list": "عرض طلبات السحب",
+      "get": "عرض تفاصيل طلب السحب",
+      "change_status": "تغيير حالة طلب السحب"
+    },
+    "event_media_print_request": {
+      "list": "عرض طلبات طباعة الوسائط",
+      "get": "عرض تفاصيل طلب طباعة الوسائط",
+      "update": "تحديث طلب طباعة الوسائط",
+      "change_status": "تغيير حالة طلب طباعة الوسائط"
+    },
+    "notification_campaign": {
+      "list": "عرض الإشعارات",
+      "get": "عرض تفاصيل الإشعار",
+      "update": "تحديث إشعار",
+      "create": "إنشاء إشعار",
+      "delete": "حذف إشعار",
+      "send": "إرسال إشعار"
+    }
+  }
+}

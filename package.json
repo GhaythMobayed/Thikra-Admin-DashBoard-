@@ -1,0 +1,51 @@
+{
+  "name": "thikra",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "eslint .",
+    "preview": "vite preview",
+    "build:staging": "vite build --mode staging",
+    "build:staging2": "vite build --mode staging2",
+    "build:uat": "vite build --mode uat",
+    "build:main": "vite build --mode prod"
+  },
+  "dependencies": {
+    "@fingerprintjs/fingerprintjs": "^4.5.1",
+    "@reduxjs/toolkit": "^2.11.2",
+    "antd": "^6.1.1",
+    "axios": "^1.13.2",
+    "bootstrap": "^5.3.8",
+    "dayjs": "^1.11.18",
+    "hugeicons-react": "^0.3.0",
+    "i18next": "^25.7.3",
+    "i18next-browser-languagedetector": "^8.2.0",
+    "mobile-device-detect": "^0.4.3",
+    "react": "^19.2.0",
+    "react-country-flag": "^3.1.0",
+    "react-dom": "^19.2.0",
+    "react-i18next": "^16.5.0",
+    "react-icons": "^5.5.0",
+    "react-redux": "^9.2.0",
+    "react-router-dom": "^7.11.0",
+    "recharts": "^3.6.0",
+    "sass": "^1.97.1",
+    "uuid": "^13.0.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.21.0",
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "@vitejs/plugin-react": "^4.3.4",
+    "eslint": "^9.21.0",
+    "eslint-plugin-react-hooks": "^5.1.0",
+    "eslint-plugin-react-refresh": "^0.4.19",
+    "globals": "^15.15.0",
+    "sass": "^1.86.0",
+    "sass-loader": "^16.0.5",
+    "vite": "^6.2.0"
+  }
+}

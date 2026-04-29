@@ -1,0 +1,9 @@
+.PricePackage-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.PricePackage-container .ant-typography {
+  padding: 0 !important;
+  margin: 0 !important;
+}/*# sourceMappingURL=PricePackage.css.map */

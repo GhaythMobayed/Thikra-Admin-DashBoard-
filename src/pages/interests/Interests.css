@@ -1,0 +1,42 @@
+.interests-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.interests-container .ant-typography {
+  padding: 0 !important;
+  margin: 0 !important;
+}
+.interests-container .interests-list .ant-col {
+  display: flex;
+}
+.interests-container .interests-list .ant-card {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+.interests-container .ant-card-body {
+  padding: 10px 20px !important;
+  min-height: auto;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+.interests-container .interests-card {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+.interests-container .interests-card .interests-name {
+  text-align: center;
+  width: 100%;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  display: block;
+}/*# sourceMappingURL=Interests.css.map */

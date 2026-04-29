@@ -1,0 +1,10 @@
+.PricePackage-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+
+  .ant-typography {
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+}

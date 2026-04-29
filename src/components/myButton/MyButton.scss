@@ -1,0 +1,21 @@
+@use "../../App.scss";
+/*
+.button--primary {
+  color: whitesmoke;
+  &.ant-btn,
+  &.ant-btn-primary {
+    //background: get-color($colors, surface, primary) !important;
+    
+    color: if(map-get($colors, text), map-get(map-get($colors, text), primary), whitesmoke);
+  }
+}
+
+.button--secondary {
+  color: whitesmoke;
+  &.ant-btn,
+  &.ant-btn-default {
+    background: get-color($colors, surface, secondary) !important;
+    border-color: transparent !important;
+  }
+}
+*/

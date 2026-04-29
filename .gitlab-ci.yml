@@ -1,0 +1,58 @@
+stages:
+  - compile
+  - build
+  - deploy
+
+variables:
+  REGISTRY_IMAGE_TAG: $CI_REGISTRY_IMAGE:$CI_COMMIT_REF_SLUG
+  ESLINT_NO_DEV_ERRORS: true
+  DISABLE_ESLINT_PLUGIN: true
+
+compile_react:
+  image: node:20-alpine
+  stage: compile
+  tags:
+    - staging
+  only:
+    - staging
+    - staging2
+    - uat
+    - main
+  artifacts:
+    name: "$CI_PROJECT_PATH-$CI_COMMIT_TIMESTAMP"
+    expire_in: 1 week
+    paths:
+      - dist/* # Update to save the `build` directory artifacts
+  script:
+    - apk add npm
+    - rm -rf node_modules package-lock.json
+    - npm install
+    - NODE_OPTIONS=--max_old_space_size=2048 npm run build:${CI_COMMIT_BRANCH}
+
+build_docker:
+  image: docker:latest
+  stage: build
+  tags:
+    - staging
+  services:
+    - docker:dind
+  only:
+    - staging
+    - uat
+    - main
+  dependencies:
+    - compile_react # Ensure build stage uses artifacts from compile stage
+  script:
+    - docker login -u $CI_REGISTRY_USER -p $CI_JOB_TOKEN $CI_REGISTRY
+    - docker build --build-arg --no-cache -t $REGISTRY_IMAGE_TAG .
+    - docker push $REGISTRY_IMAGE_TAG
+
+deploy_container:
+  stage: deploy
+  only:
+    - staging
+    - uat
+    - main
+  trigger:
+    project: thikra/deployer
+    branch: ${CI_COMMIT_BRANCH}

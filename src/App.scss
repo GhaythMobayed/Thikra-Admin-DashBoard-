@@ -1,0 +1,46 @@
+@use "./AntdDarkTheme.scss";
+
+$breakpoints: (
+  xs: 0,
+  sm: 576px,
+  md: 768px,
+  lg: 992px,
+  xl: 1200px,
+  xxl: 1600px,
+);
+
+:root {
+  * {
+    box-sizing: border-box;
+    
+  }
+
+  --primary: linear-gradient(45deg, #1bacc0 30%, #f58421 60%, #c10a35 100%);
+  --secondary: linear-gradient(0deg, #191919, #474747);
+  --default: #00030a;
+  --muted: #0b0d14;
+  --elevated: #14171d;
+  --elevated--secondary: #1d2029;
+
+  --text--primary: #ffffff;
+  --text--secondary: #cccece;
+  --text--tertiary: #3b3d43;
+
+  --border--default: #3e4044;
+
+  --danger--surface: #140e14;
+  --danger--content: #ff8f8f;
+
+   --blue--surface: #1badc02a;
+  --blue--content: #1bacc0;
+
+  --box-shadow: 0 4px 8px rgba(0, 0, 0, 0.75), 0 20px 50px rgba(0, 0, 0, 0.65);
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    color: var(--text--primary);
+  }
+}

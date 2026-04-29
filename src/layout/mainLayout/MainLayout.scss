@@ -1,0 +1,125 @@
+@use "../../App.scss";
+@import url("https://fonts.googleapis.com/css2?family=Lobster&display=swap");
+
+.logo-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+.logo {
+  font-family: "Lobster", sans-serif;
+  font-weight: 400;
+
+  color: var(--text--primary);
+}
+
+.drawer-button.ant-btn {
+  background-color: var(--elevated) !important;
+  .anticon {
+    color: var(--text--primary);
+  }
+
+  &:hover,
+  &:focus,
+  &:focus-visible {
+    transform: translateY(-5px);
+    transition: all 0.3s ease;
+    border-color: var(--border--default) !important;
+    .anticon {
+      color: var(--text--primary);
+    }
+  }
+}
+
+.ant-layout-header {
+  @media (max-width: 550px) {
+    padding: 0 20px;
+  }
+
+  border: none !important;
+}
+
+.main-sidebar,
+.ant-layout-sider {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+
+  padding: 0 !important;
+
+  .sidebar-content {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+  }
+
+  .logo-container {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    padding: 16px;
+    text-align: center;
+    flex-shrink: 0; // logo does not shrink
+    background-color: var(--muted);
+  }
+
+  .menu-wrapper {
+    overflow-y: auto;
+    flex: 1; // take remaining space
+    position: relative;
+    padding: 0px 9px;
+
+    width: 100%;
+    &::-webkit-scrollbar {
+      display: none;
+    }
+  }
+}
+
+.inner-layout {
+  height: calc(100vh - 88px);
+
+  .layout-content-div {
+    min-height: calc(100vh - 88px) !important;
+
+    .main-content {
+      height: calc(100vh - 88px) !important;
+      overflow-y: auto;
+      overflow-x: auto;
+      &::-webkit-scrollbar {
+        display: none;
+      }
+    }
+  }
+}
+.header-logout-button {
+  background: var(--danger--surface) !important;
+  border: none !important;
+  .anticon {
+    color: var(--danger--content);
+  }
+
+  &:hover,
+  &:focus,
+  &:focus-visible {
+    transform: translateY(-5px);
+    transition: all 0.3s ease;
+    border-color: var(--border--default) !important;
+  }
+}
+.header-profile-button {
+  background: var(--primary) !important;
+  border: none !important;
+  cursor: pointer !important;
+
+  &:hover,
+  &:focus,
+  &:focus-visible {
+    transform: translateY(-5px);
+    transition: all 0.3s ease;
+    border-color: var(--border--default) !important;
+  }
+}

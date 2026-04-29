@@ -1,0 +1,17 @@
+.admins-list {
+    .ant-card-body{
+        padding: 20px 10px;
+    }
+    .admin-card {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        .admin-card-details {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+    }
+
+}

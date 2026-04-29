@@ -1,0 +1,640 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "add": "Add",
+    "search": "Search",
+    "filter": "Filter",
+    "clear": "Clear",
+    "submit": "Submit",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "close": "Close",
+    "confirm": "Confirm",
+    "yes": "Yes",
+    "no": "No",
+    "ok": "OK",
+    "error": "Error",
+    "success": "Success",
+    "warning": "Warning",
+    "info": "Information",
+    "pleaseSelect": "Please select",
+    "deleting": "Deleting...",
+    "actions": "Actions",
+    "messages": {
+      "error": "Something went wrong",
+      "success": "Done Successfully"
+    }
+  },
+  "sidebar": {
+    "dashboard": "Dashboard",
+    "events": "Events",
+    "event-media-print-requests": "Event Media Print Requests",
+    "notification": "Notification",
+    "faq": "FAQ",
+    "tickets": "Tickets",
+    "interests": "Interests",
+    "price-package": "Price Package",
+    "withdraw-requests": "Withdraw Requests",
+    "payments": "Payments",
+    "admins": "Admins",
+    "roles": "Roles",
+    "languages": "Languages"
+  },
+
+  "title": "thikra",
+  "actions": {
+    "viewDetails": "View Details",
+    "edit": "Edit",
+    "changeStatus": "Change Status",
+    "send": "Send",
+    "delete": "Delete",
+    "archive": "Archive",
+    "cancel": "Cancel",
+    "apply": "Apply",
+    "nextStatus": "Next Status",
+    "reset": "Reset",
+    "copyClientID": "Copy Client ID",
+    "copyPaymentID": "Copy Payment ID",
+    "copyEventID": "Copy Event ID",
+    "coped": "Coped",
+    "recipientsCount": "Recipients Count"
+  },
+  "auth": {
+    "welcomeBack": "Welcom Back👋",
+    "signInMessage": "please sign in to access the app",
+    "login": "Sign in",
+    "logout": "Logout",
+    "emailOrUsername": "Email or username",
+    "emailOrUsernamePlaceholder": "Enter your email or username",
+    "emailOrUsernameError": "Please enter email or username",
+    "password": "Password",
+    "passwordPlaceholder": "Enter your password",
+    "passwordError": "Please enter password",
+    "createAccount": "Create an account",
+    "forgotPassword": "Forgot password?",
+    "rememberMe": "Remember me",
+    "loginSuccess": "Login successful",
+    "loginError": "Login failed",
+    "invalidCredentials": "Invalid email/username or password"
+  },
+  "languages": {
+    "english": "English",
+    "arabic": "العربية",
+    "spanish": "Español",
+    "french": "Français"
+  },
+  "modals": {
+    "title": "Title",
+    "create": "Create",
+    "update": "Update",
+    "descriptions": "Descriptions",
+    "order": "Order",
+    "price": "Price",
+    "priceDiscount": "Price discount",
+    "hasDiscount": "Has discount",
+    "popular": "Popular",
+    "next": "Next",
+    "previous": "Previous",
+    "uploadPicture": "Upload picture",
+    "uploadVideo": "Upload video",
+    "cancel": "Cancel",
+    "save": "Save",
+    "name": "Name",
+    "guestLimit": "Guest Limit",
+    "shotsLimit": "Shots Limit"
+  },
+  "events": {
+    "title": "Events",
+    "table": {
+      "name": "Name",
+      "startDateTime": "Start Date Time",
+      "endDateTime": "End Date Time",
+      "price": "Price",
+      "status": "Status",
+      "actions": "Actions"
+    },
+
+    "filters": {
+      "status": "Status",
+      "clientId": "Client ID",
+
+      "search": "Search by event name",
+      "startDateFrom": "Start date from",
+      "startDateTo": "Start date to"
+    },
+
+    "statusOptions": {
+      "draft": "Draft",
+      "active": "Active",
+      "finished": "Finished",
+      "archived": "Archived"
+    },
+
+    "viewModal": {
+      "title": "Event Details",
+
+      "labels": {
+        "eventName": "Event Name",
+        "status": "Status",
+        "startDate": "Start Date",
+        "endDate": "End Date",
+        "clientName": "Client Name",
+        "clientEmail": "Client Email",
+        "createdAt": "Created At",
+        "updatedAt": "Updated At",
+
+        "totalGuests": "Total Guests",
+        "totalMedia": "Total Media",
+        "totalMessages": "Total Messages",
+        "totalGifts": "Total Gifts",
+        "giftAmount": "Gift Amount",
+
+        "galleryUploadAllowed": "Gallery Upload Allowed",
+        "shortVideoAllowed": "Short Video Allowed",
+        "shortVideoDuration": "Short Video Duration",
+        "autoDeleteAfter": "Auto Delete After"
+      },
+
+      "values": {
+        "yes": "Yes",
+        "no": "No",
+        "seconds": "seconds",
+        "hours": "hours"
+      }
+    },
+
+    "changeStatusModal": {
+      "title": "Change Status",
+      "save": "Save"
+    }
+  },
+
+  "eventMediaPrintRequest": {
+    "title": "Event Media Print Requests",
+    "cancelConfirm": "Are you sure you want to cancel this print request?",
+    "confirmChange": "Are you sure you want to change the status ({{current}}) to the next step ({{next}})?",
+
+    "filters": {
+      "status": "Status",
+      "eventId": "Event ID",
+      "clientId": "Client ID",
+      "pending": "Pending",
+      "approved": "Approved",
+      "rejected": "Rejected"
+    },
+
+    "table": {
+      "event": "Event",
+      "client": "Client",
+      "status": "Status",
+      "numberOfPhotos": "Number of Photos",
+      "createdAt": "Created At",
+      "actions": "Actions",
+      "view": "View",
+      "edit": "Edit"
+    },
+
+    "showDetailsModal": {
+      "showDetails": "Print Request Details",
+      "status": "Status",
+      "numberOfPhotos": "Number of Photos",
+      "allPhotos": "All Photos",
+      "deliveryAddress": "Delivery Address",
+      "deliveryPhone": "Delivery Phone",
+      "deliveryNotes": "Delivery Notes",
+      "clientNotes": "Client Notes",
+      "adminNotes": "Admin Notes",
+      "printingCost": "Printing Cost",
+      "deliveryCost": "Delivery Cost",
+      "totalCost": "Total Cost",
+      "createdAt": "Created At",
+      "updatedAt": "Updated At",
+      "selectedMedias": "Selected Medias",
+      "yes": "Yes",
+      "no": "No",
+      "download": "Download all images"
+    },
+    "status": {
+      "pending": "Pending",
+      "processing": "Processing",
+      "printed": "Printed",
+      "shipped": "Shipped",
+      "delivered": "Delivered",
+      "completed": "Completed",
+      "cancelled": "Cancelled"
+    }
+  },
+
+  "interests": {
+    "interestsList": "Interests list",
+    "searchByName": "Search by name",
+    "addNewInterest": "Add new interest",
+    "editInterest": "Edit interest",
+    "deleteInterest": "Delete interest",
+    "deleteConfirm": "Are you sure you want to delete this interest?",
+    "deleteSuccess": "Interest has been deleted successfully",
+    "updateSuccess": "Interest has been updated successfully",
+    "createSuccess": "Interest has been created successfully",
+    "uploadPicture": "Upload picture",
+    "updatePicture": "Update picture"
+  },
+
+  "pricePackages": {
+    "title": "Price Packages",
+    "addNewPricePackage": "Add new price package",
+    "searchPlaceholder": "Search by name",
+    "table": {
+      "name": "Name",
+      "description": "Description",
+      "limits": "Limits",
+      "guests": "Guests",
+      "shots": "Shots",
+      "price": "Price",
+      "status": "Status",
+      "createdAt": "Created At"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "editModal": {
+      "addButton": "Add New Price Package",
+      "createTitle": "Add Price Package",
+      "editTitle": "Edit Price Package",
+
+      "fields": {
+        "name": "Name",
+        "description": "Description",
+        "guestLimit": "Guest Limit",
+        "shotsLimit": "Shots Limit",
+        "price": "Price",
+        "isActive": "Is Active"
+      },
+
+      "actions": {
+        "create": "Create",
+        "update": "Update"
+      }
+    }
+  },
+
+  "faq": {
+    "faqList": "Faqs list",
+    "addNewFaq": "Add new question",
+    "editFaq": "Edit question",
+    "question": "Question",
+    "answer": "Answer",
+    "deleteConfirm": "Are you sure you want to delete this question ?",
+    "deleteSuccess": "Question has been deleted successfully",
+    "updateSuccess": "Question has been updated successfully",
+    "createSuccess": "Question has been created successfully"
+  },
+
+  "tickets": {
+    "tickets": "Tickets",
+    "ticket": "Ticket",
+    "client": "Client",
+    "createdAt": "Created at",
+    "title": "Title",
+    "description": "Description",
+    "reply": "Reply",
+    "status": "Status",
+    "media": "Media",
+    "actions": "Actions",
+    "edit": "Edit",
+    "closed": "Closed",
+    "open": "Open",
+    "inProgress": "In progress",
+    "update": "Update",
+    "updateTicket": "Update ticket",
+    "updatedAt": "Updated at",
+    "orderId": "Order id",
+    "type": "Type",
+    "issueType": "Issue type",
+    "viewTicketDetails": "View ticket details",
+    "close": "Close",
+    "copiedToClipboard": "Copied to clipboard",
+    "suggestion": "Suggestion",
+    "complaint": "Complaint",
+    "inquiry": "Inquiry",
+    "missingItem": "Missing item",
+    "wrongItem": "Wrong item",
+    "lateDelivery": "Late delivery",
+    "poorPacking": "Poor packing",
+    "wrongPrice": "Wrong price",
+    "other": "Other",
+    "filterByClient": "Filter by client",
+    "filterByStatus": "Filter by status",
+    "filterByType": "Filter by type",
+    "allStatus": "All statuses",
+    "allTypes": "All types"
+  },
+
+  "notificationCampaigns": {
+    "title": "Notification Campaigns",
+    "status": "Status",
+    "statuses": {
+      "draft": "Draft",
+      "scheduled": "Scheduled",
+      "sent": "Sent",
+      "cancelled": "Cancelled",
+      "archived": "Archived"
+    },
+
+    "dietaryPreferencesValues": {
+      "client": "Client",
+      "admin": "Admin"
+    },
+
+    "confirm": {
+      "send": "Are you sure you want to send this campaign?",
+      "archive": "Are you sure you want to archive this campaign?",
+      "cancel": "Are you sure you want to cancel this campaign?",
+      "delete": "This action cannot be undone. Delete this campaign?"
+    },
+    "editModal": {
+      "title": "Edit Notification"
+    },
+
+    "addModal": {
+      "addButton": "Add Notification",
+      "modalTitle": "Add New Notification Campaign",
+      "createSuccess": "Notification campaign has been created successfully"
+    },
+
+    "fields": {
+      "title": "Title",
+      "body": "Body",
+      "targetingType": "Targeting Type",
+      "city": "City",
+      "totalRecipients": "Total Recipients",
+      "latitude": "Latitude",
+      "longitude": "Longitude",
+      "radius": "Radius (km)",
+      "dietaryPreferences": "Dietary Preferences",
+      "inactiveDays": "Inactive Days",
+      "scheduledAt": "Schedule At",
+      "status": "Status",
+      "createdAt": "Created At"
+    },
+
+    "placeholders": {
+      "title": "Notification title",
+      "body": "Notification message",
+      "city": "Optional",
+      "latitude": "Enter latitude",
+      "longitude": "Enter longitude",
+      "radius": "Enter radius",
+      "dietaryPreferences": "Select dietary preferences",
+      "inactiveDays": "Number of inactive days"
+    },
+
+    "targetingTypes": {
+      "all_users": "All Users",
+      "targeted": "Targeted"
+    }
+  },
+
+  "withdrawRequests": {
+    "title": "Withdraw Requests",
+    "viewWithdrawRequest": "Withdraw Request Details",
+    "filters": {
+      "status": "Status",
+      "searchClientId": "Search by client ID"
+    },
+    "table": {
+      "clientId": "Client ID",
+      "clientName": "Client Name",
+      "amount": "Amount",
+      "status": "Status",
+      "clientNotes": "Client Notes",
+      "adminNotes": "Admin Notes",
+      "createdAt": "Created At",
+      "updatedAt": "Updated At",
+      "completedAt": "Completed At",
+      "actions": "Actions"
+    },
+    "fields": {
+      "id": "Withdraw ID",
+      "clientName": "Client Name",
+      "status": "Status",
+      "amount": "Amount",
+      "clientNotes": "Client Notes",
+      "adminNotes": "Admin Notes",
+      "completedAt": "Completed At",
+      "createdAt": "Created At",
+      "updatedAt": "Updated At"
+    },
+    "status": {
+      "active": "Active",
+      "Inactive": "Inactive"
+    }
+  },
+
+  "payments": {
+    "title": "Payments",
+    "table": {
+      "id": "ID",
+      "status": "Status",
+      "method": "Method",
+      "amount": "Amount",
+      "paidAt": "Paid At",
+      "createdAt": "Created At",
+      "actions": "Actions"
+    },
+    "filter": "Filter",
+    "filters": {
+      "clientId": "Client ID",
+      "eventId": "Event ID",
+      "status": "Status",
+      "method": "Method",
+      "type": "Type",
+      "search": "Payment ID / Telr / Card last 4",
+      "dateFrom": "Date From",
+      "dateTo": "Date To"
+    },
+    "status": {
+      "pending": "Pending",
+      "authorized": "Authorized",
+      "paid": "Paid",
+      "declined": "Declined",
+      "cancelled": "Cancelled",
+      "failed": "Failed",
+      "refunded": "Refunded"
+    },
+    "method": {
+      "credit_card": "Credit Card",
+      "debit_card": "Debit Card",
+      "cash": "Cash",
+      "wallet": "Wallet"
+    },
+    "type": {
+      "subscription": "Subscription",
+      "gift": "Gift"
+    }
+  },
+
+  "profile": {
+    "profile": "Profile",
+    "profilePicture": "Profile picture",
+    "basicInfo": "Basic info",
+    "updatePicture": "Update picture",
+    "addPicture": "Upload picture",
+    "name": "Name",
+    "userName": "User name",
+    "email": "Email",
+    "save": "Save",
+    "changePassword": "Change password",
+    "currentPassword": "Current password",
+    "newPassword": "New password",
+    "updateSuccess": "Profile has been updated successfully",
+    "passwordUpdateSuccess": "Password has been updated successfully"
+  },
+  "admins": {
+    "editAdmin": "Edit",
+    "role": "Role",
+    "admins": "Admins",
+    "adminsList": "Admins list",
+    "addNewAdmin": "Add new admin",
+    "createSuccess": "Admin has been created successfully",
+    "deleteSuccess": "Admin has been deleted successfully",
+    "name": "Name",
+    "userName": "User name",
+    "email": "Email",
+    "password": "Password",
+    "deleteAdmin": "Delete admin",
+    "deleteConfirm": "Are you sure you want to delete this admin ?"
+  },
+  "roles": {
+    "rolesList": "Roles list",
+    "noRoles": "No roles",
+    "addNewRole": "Add new role",
+    "editRole": "Edit role",
+    "name": "Name",
+    "permissions": "Permissions",
+    "selectPermissions": "Select permissions",
+    "noPermissions": "No permissions",
+    "status": "Status",
+    "active": "Active",
+    "deactivate": "Deactivate"
+  },
+  "languagesPage": {
+    "languagesList": "Languages list",
+    "addNewLanguage": "Add new language",
+    "editLanguage": "Edit language",
+    "deleteConfirm": "Are you sure you want to delete this language ?",
+    "name": "Name",
+    "code": "Code",
+    "direction": "Direction",
+    "rtl": "Right to left",
+    "ltr": "Left to right",
+    "deleteSuccess": "Language has been deleted successfully",
+    "updateSuccess": "Language has been updated successfully",
+    "createSuccess": "Language has been created successfully"
+  },
+  "permissions": {
+    "admin": {
+      "list": "List admins",
+      "create": "Create admin",
+      "update": "Update admin",
+      "delete": "Delete admin"
+    },
+    "role": {
+      "list": "List roles",
+      "create": "Create role",
+      "update": "Update role",
+      "change_status": "Change role status"
+    },
+
+    "client": {
+      "list": "List clients"
+    },
+
+    "invoice": {
+      "list": "List invoices"
+    },
+    "coupon": {
+      "list": "List coupons",
+      "create": "Create coupon"
+    },
+    "ticket": {
+      "list": "List tickets",
+      "update": "Update ticket"
+    },
+    "faq": {
+      "list": "List faqs",
+      "get": "Get faq",
+      "create": "Create faq",
+      "update": "Update faq",
+      "delete": "Delete faq"
+    },
+
+    "language": {
+      "list": "List languages",
+      "create": "Create language",
+      "update": "Update language",
+      "delete": "Delete language"
+    },
+    "media": {
+      "pending_dish_videos": "Pending dish videos",
+      "change_status": "Change media status"
+    },
+    "translation": {
+      "list": "List translations",
+      "update": "Update translation"
+    },
+
+    "interest": {
+      "list": "View Interests",
+      "create": "Create Interest",
+      "update": "Update Interest",
+      "delete": "Delete Interest"
+    },
+
+    "price_package": {
+      "list": "View Price Packages",
+      "get": "View Price Package Details",
+      "create": "Create Price Package",
+      "update": "Update Price Package",
+      "delete": "Delete Price Package"
+    },
+
+    "event": {
+      "list": "View Events",
+      "get": "View Event Details",
+      "change_status": "Change Event Status"
+    },
+
+    "payment": {
+      "list": "View Payments",
+      "get": "View Payment Details",
+      "change_status": "Change Payment Status"
+    },
+
+    "withdraw_request": {
+      "list": "View Withdraw Requests",
+      "get": "View Withdraw Request Details",
+      "change_status": "Change Withdraw Request Status"
+    },
+
+    "event_media_print_request": {
+      "list": "View Media Print Requests",
+      "get": "View Media Print Request Details",
+      "update": "Update Media Print Request",
+      "change_status": "Change Media Print Request Status"
+    },
+    "notification_campaign": {
+      "list": "View Notifications",
+      "get": "View Notification Details",
+      "update": "Update Notification",
+      "create": "Create Notification",
+      "delete": "Delete Notification",
+      "send": "Send Notification"
+    }
+  }
+}

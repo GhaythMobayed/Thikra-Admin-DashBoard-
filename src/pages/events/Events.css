@@ -1,0 +1,9 @@
+.Events-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.Events-container .ant-typography {
+  padding: 0 !important;
+  margin: 0 !important;
+}/*# sourceMappingURL=Events.css.map */

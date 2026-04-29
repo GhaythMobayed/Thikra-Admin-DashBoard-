@@ -1,0 +1,607 @@
+{
+  "common": {
+    "loading": "Chargement...",
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "add": "Ajouter",
+    "search": "Rechercher",
+    "filter": "Filtrer",
+    "clear": "Effacer",
+    "submit": "Soumettre",
+    "back": "Retour",
+    "next": "Suivant",
+    "previous": "Précédent",
+    "close": "Fermer",
+    "confirm": "Confirmer",
+    "yes": "Oui",
+    "no": "Non",
+    "ok": "OK",
+    "error": "Erreur",
+    "success": "Succès",
+    "warning": "Attention",
+    "info": "Information",
+    "pleaseSelect": "Veuillez sélectionner",
+    "deleting": "Suppression...",
+    "actions": "Actions",
+    "messages": {
+      "error": "Une erreur est survenue",
+      "success": "Opération réussie"
+    }
+  },
+  "sidebar": {
+    "dashboard": "Tableau de Bord",
+    "events": "Événements",
+    "event-media-print-requests": "Demandes d'Impression Média",
+    "notification": "Notifications",
+    "faq": "FAQ",
+    "tickets": "Tickets",
+    "interests": "Centres d'Intérêt",
+    "price-package": "Forfaits de Prix",
+    "withdraw-requests": "Demandes de Retrait",
+    "payments": "Paiements",
+    "admins": "Administrateurs",
+    "roles": "Rôles",
+    "languages": "Langues"
+  },
+  "title": "thikra",
+  "actions": {
+    "viewDetails": "Voir les détails",
+    "edit": "Modifier",
+    "changeStatus": "Changer le statut",
+    "send": "Envoyer",
+    "delete": "Supprimer",
+    "archive": "Archiver",
+    "cancel": "Annuler",
+    "apply": "Appliquer",
+    "nextStatus": "Statut suivant",
+    "reset": "Réinitialiser",
+    "copyClientID": "Copier l'ID client",
+    "copyPaymentID": "Copier l'ID de paiement",
+    "copyEventID": "Copier l'ID d'événement",
+    "coped": "Copié",
+    "recipientsCount": "Nombre de destinataires"
+  },
+  "auth": {
+    "welcomeBack": "Bon retour 👋",
+    "signInMessage": "Veuillez vous connecter pour accéder à l'application",
+    "login": "Se connecter",
+    "logout": "Se déconnecter",
+    "emailOrUsername": "Email ou nom d'utilisateur",
+    "emailOrUsernamePlaceholder": "Entrez votre email ou nom d'utilisateur",
+    "emailOrUsernameError": "Veuillez entrer votre email ou nom d'utilisateur",
+    "password": "Mot de passe",
+    "passwordPlaceholder": "Entrez votre mot de passe",
+    "passwordError": "Veuillez entrer votre mot de passe",
+    "createAccount": "Créer un compte",
+    "forgotPassword": "Mot de passe oublié ?",
+    "rememberMe": "Se souvenir de moi",
+    "loginSuccess": "Connexion réussie",
+    "loginError": "Échec de la connexion",
+    "invalidCredentials": "Email/nom d'utilisateur ou mot de passe invalide"
+  },
+  "languages": {
+    "english": "English",
+    "arabic": "العربية",
+    "spanish": "Español",
+    "french": "Français"
+  },
+  "modals": {
+    "title": "Titre",
+    "create": "Créer",
+    "update": "Mettre à jour",
+    "descriptions": "Descriptions",
+    "order": "Ordre",
+    "price": "Prix",
+    "priceDiscount": "Réduction",
+    "hasDiscount": "A une réduction",
+    "popular": "Populaire",
+    "next": "Suivant",
+    "previous": "Précédent",
+    "uploadPicture": "Télécharger une image",
+    "uploadVideo": "Télécharger une vidéo",
+    "cancel": "Annuler",
+    "save": "Enregistrer",
+    "name": "Nom",
+    "guestLimit": "Limite d'invités",
+    "shotsLimit": "Limite de photos"
+  },
+  "events": {
+    "title": "Événements",
+    "table": {
+      "name": "Nom",
+      "startDateTime": "Date et heure de début",
+      "endDateTime": "Date et heure de fin",
+      "price": "Prix",
+      "status": "Statut",
+      "actions": "Actions"
+    },
+    "filters": {
+      "status": "Statut",
+      "clientId": "ID client",
+      "search": "Rechercher par nom d'événement",
+      "startDateFrom": "Date de début à partir de",
+      "startDateTo": "Date de début jusqu'à"
+    },
+    "statusOptions": {
+      "draft": "Brouillon",
+      "active": "Actif",
+      "finished": "Terminé",
+      "archived": "Archivé"
+    },
+    "viewModal": {
+      "title": "Détails de l'événement",
+      "labels": {
+        "eventName": "Nom de l'événement",
+        "status": "Statut",
+        "startDate": "Date de début",
+        "endDate": "Date de fin",
+        "clientName": "Nom du client",
+        "clientEmail": "Email du client",
+        "createdAt": "Créé le",
+        "updatedAt": "Mis à jour le",
+        "totalGuests": "Total invités",
+        "totalMedia": "Total médias",
+        "totalMessages": "Total messages",
+        "totalGifts": "Total cadeaux",
+        "giftAmount": "Montant des cadeaux",
+        "galleryUploadAllowed": "Téléchargement galerie autorisé",
+        "shortVideoAllowed": "Vidéo courte autorisée",
+        "shortVideoDuration": "Durée vidéo courte",
+        "autoDeleteAfter": "Suppression automatique après"
+      },
+      "values": {
+        "yes": "Oui",
+        "no": "Non",
+        "seconds": "secondes",
+        "hours": "heures"
+      }
+    },
+    "changeStatusModal": {
+      "title": "Changer le statut",
+      "save": "Enregistrer"
+    }
+  },
+  "eventMediaPrintRequest": {
+    "title": "Demandes d'Impression Média",
+    "cancelConfirm": "Êtes-vous sûr de vouloir annuler cette demande d'impression ?",
+    "confirmChange": "Êtes-vous sûr de vouloir changer le statut ({{current}}) vers l'étape suivante ({{next}}) ?",
+    "filters": {
+      "status": "Statut",
+      "eventId": "ID événement",
+      "clientId": "ID client",
+      "pending": "En attente",
+      "approved": "Approuvé",
+      "rejected": "Rejeté"
+    },
+    "table": {
+      "event": "Événement",
+      "client": "Client",
+      "status": "Statut",
+      "numberOfPhotos": "Nombre de photos",
+      "createdAt": "Créé le",
+      "actions": "Actions",
+      "view": "Voir",
+      "edit": "Modifier"
+    },
+    "showDetailsModal": {
+      "showDetails": "Détails de la demande d'impression",
+      "status": "Statut",
+      "numberOfPhotos": "Nombre de photos",
+      "allPhotos": "Toutes les photos",
+      "deliveryAddress": "Adresse de livraison",
+      "deliveryPhone": "Téléphone de livraison",
+      "deliveryNotes": "Notes de livraison",
+      "clientNotes": "Notes du client",
+      "adminNotes": "Notes de l'administrateur",
+      "printingCost": "Coût d'impression",
+      "deliveryCost": "Coût de livraison",
+      "totalCost": "Coût total",
+      "createdAt": "Créé le",
+      "updatedAt": "Mis à jour le",
+      "selectedMedias": "Médias sélectionnés",
+      "yes": "Oui",
+      "no": "Non",
+      "download": "Télécharger toutes les images"
+    },
+    "status": {
+      "pending": "En attente",
+      "processing": "En traitement",
+      "printed": "Imprimé",
+      "shipped": "Expédié",
+      "delivered": "Livré",
+      "completed": "Terminé",
+      "cancelled": "Annulé"
+    }
+  },
+  "interests": {
+    "interestsList": "Liste des centres d'intérêt",
+    "searchByName": "Rechercher par nom",
+    "addNewInterest": "Ajouter un centre d'intérêt",
+    "editInterest": "Modifier le centre d'intérêt",
+    "deleteInterest": "Supprimer le centre d'intérêt",
+    "deleteConfirm": "Êtes-vous sûr de vouloir supprimer ce centre d'intérêt ?",
+    "deleteSuccess": "Centre d'intérêt supprimé avec succès",
+    "updateSuccess": "Centre d'intérêt mis à jour avec succès",
+    "createSuccess": "Centre d'intérêt créé avec succès",
+    "uploadPicture": "Télécharger une image",
+    "updatePicture": "Mettre à jour l'image"
+  },
+  "pricePackages": {
+    "title": "Forfaits de Prix",
+    "addNewPricePackage": "Ajouter un forfait de prix",
+    "searchPlaceholder": "Rechercher par nom",
+    "table": {
+      "name": "Nom",
+      "description": "Description",
+      "limits": "Limites",
+      "guests": "Invités",
+      "shots": "Photos",
+      "price": "Prix",
+      "status": "Statut",
+      "createdAt": "Créé le"
+    },
+    "status": {
+      "active": "Actif",
+      "inactive": "Inactif"
+    },
+    "editModal": {
+      "addButton": "Ajouter un forfait de prix",
+      "createTitle": "Ajouter un forfait de prix",
+      "editTitle": "Modifier le forfait de prix",
+      "fields": {
+        "name": "Nom",
+        "description": "Description",
+        "guestLimit": "Limite d'invités",
+        "shotsLimit": "Limite de photos",
+        "price": "Prix",
+        "isActive": "Est actif"
+      },
+      "actions": {
+        "create": "Créer",
+        "update": "Mettre à jour"
+      }
+    }
+  },
+  "faq": {
+    "faqList": "Liste des FAQ",
+    "addNewFaq": "Ajouter une question",
+    "editFaq": "Modifier la question",
+    "question": "Question",
+    "answer": "Réponse",
+    "deleteConfirm": "Êtes-vous sûr de vouloir supprimer cette question ?",
+    "deleteSuccess": "Question supprimée avec succès",
+    "updateSuccess": "Question mise à jour avec succès",
+    "createSuccess": "Question créée avec succès"
+  },
+  "tickets": {
+    "tickets": "Tickets",
+    "ticket": "Ticket",
+    "client": "Client",
+    "createdAt": "Créé le",
+    "title": "Titre",
+    "description": "Description",
+    "reply": "Répondre",
+    "status": "Statut",
+    "media": "Média",
+    "actions": "Actions",
+    "edit": "Modifier",
+    "closed": "Fermé",
+    "open": "Ouvert",
+    "inProgress": "En cours",
+    "update": "Mettre à jour",
+    "updateTicket": "Mettre à jour le ticket",
+    "updatedAt": "Mis à jour le",
+    "orderId": "ID commande",
+    "type": "Type",
+    "issueType": "Type de problème",
+    "viewTicketDetails": "Voir les détails du ticket",
+    "close": "Fermer",
+    "copiedToClipboard": "Copié dans le presse-papiers",
+    "suggestion": "Suggestion",
+    "complaint": "Réclamation",
+    "inquiry": "Demande",
+    "missingItem": "Article manquant",
+    "wrongItem": "Article erroné",
+    "lateDelivery": "Livraison tardive",
+    "poorPacking": "Mauvais emballage",
+    "wrongPrice": "Prix erroné",
+    "other": "Autre",
+    "filterByClient": "Filtrer par client",
+    "filterByStatus": "Filtrer par statut",
+    "filterByType": "Filtrer par type",
+    "allStatus": "Tous les statuts",
+    "allTypes": "Tous les types"
+  },
+  "notificationCampaigns": {
+    "title": "Campagnes de notification",
+    "status": "Statut",
+    "statuses": {
+      "draft": "Brouillon",
+      "scheduled": "Planifié",
+      "sent": "Envoyé",
+      "cancelled": "Annulé",
+      "archived": "Archivé"
+    },
+    "dietaryPreferencesValues": {
+      "client": "Client",
+      "admin": "Administrateur"
+    },
+    "confirm": {
+      "send": "Êtes-vous sûr de vouloir envoyer cette campagne ?",
+      "archive": "Êtes-vous sûr de vouloir archiver cette campagne ?",
+      "cancel": "Êtes-vous sûr de vouloir annuler cette campagne ?",
+      "delete": "Cette action est irréversible. Supprimer cette campagne ?"
+    },
+    "editModal": {
+      "title": "Modifier la notification"
+    },
+    "addModal": {
+      "addButton": "Ajouter une notification",
+      "modalTitle": "Ajouter une campagne de notification",
+      "createSuccess": "Campagne de notification créée avec succès"
+    },
+    "fields": {
+      "title": "Titre",
+      "body": "Message",
+      "targetingType": "Type de ciblage",
+      "city": "Ville",
+      "totalRecipients": "Nombre total de destinataires",
+      "latitude": "Latitude",
+      "longitude": "Longitude",
+      "radius": "Rayon (km)",
+      "dietaryPreferences": "Préférences alimentaires",
+      "inactiveDays": "Jours d'inactivité",
+      "scheduledAt": "Planifié le",
+      "status": "Statut",
+      "createdAt": "Créé le"
+    },
+    "placeholders": {
+      "title": "Titre de la notification",
+      "body": "Message de la notification",
+      "city": "Optionnel",
+      "latitude": "Entrez la latitude",
+      "longitude": "Entrez la longitude",
+      "radius": "Entrez le rayon",
+      "dietaryPreferences": "Sélectionnez les préférences alimentaires",
+      "inactiveDays": "Nombre de jours d'inactivité"
+    },
+    "targetingTypes": {
+      "all_users": "Tous les utilisateurs",
+      "targeted": "Ciblé"
+    }
+  },
+  "withdrawRequests": {
+    "title": "Demandes de retrait",
+    "viewWithdrawRequest": "Détails de la demande de retrait",
+    "filters": {
+      "status": "Statut",
+      "searchClientId": "Rechercher par ID client"
+    },
+    "table": {
+      "clientId": "ID client",
+      "clientName": "Nom du client",
+      "amount": "Montant",
+      "status": "Statut",
+      "clientNotes": "Notes du client",
+      "adminNotes": "Notes de l'administrateur",
+      "createdAt": "Créé le",
+      "updatedAt": "Mis à jour le",
+      "completedAt": "Terminé le",
+      "actions": "Actions"
+    },
+    "fields": {
+      "id": "ID retrait",
+      "clientName": "Nom du client",
+      "status": "Statut",
+      "amount": "Montant",
+      "clientNotes": "Notes du client",
+      "adminNotes": "Notes de l'administrateur",
+      "completedAt": "Terminé le",
+      "createdAt": "Créé le",
+      "updatedAt": "Mis à jour le"
+    },
+    "status": {
+      "active": "Actif",
+      "Inactive": "Inactif"
+    }
+  },
+  "payments": {
+    "title": "Paiements",
+    "table": {
+      "id": "ID",
+      "status": "Statut",
+      "method": "Méthode",
+      "amount": "Montant",
+      "paidAt": "Payé le",
+      "createdAt": "Créé le",
+      "actions": "Actions"
+    },
+    "filter": "Filtrer",
+    "filters": {
+      "clientId": "ID client",
+      "eventId": "ID événement",
+      "status": "Statut",
+      "method": "Méthode",
+      "type": "Type",
+      "search": "ID paiement / Telr / 4 derniers chiffres carte",
+      "dateFrom": "Date de début",
+      "dateTo": "Date de fin"
+    },
+    "status": {
+      "pending": "En attente",
+      "authorized": "Autorisé",
+      "paid": "Payé",
+      "declined": "Refusé",
+      "cancelled": "Annulé",
+      "failed": "Échoué",
+      "refunded": "Remboursé"
+    },
+    "method": {
+      "credit_card": "Carte de crédit",
+      "debit_card": "Carte de débit",
+      "cash": "Espèces",
+      "wallet": "Portefeuille"
+    },
+    "type": {
+      "subscription": "Abonnement",
+      "gift": "Cadeau"
+    }
+  },
+  "profile": {
+    "profile": "Profil",
+    "profilePicture": "Photo de profil",
+    "basicInfo": "Informations de base",
+    "updatePicture": "Mettre à jour la photo",
+    "addPicture": "Télécharger une photo",
+    "name": "Nom",
+    "userName": "Nom d'utilisateur",
+    "email": "Email",
+    "save": "Enregistrer",
+    "changePassword": "Changer le mot de passe",
+    "currentPassword": "Mot de passe actuel",
+    "newPassword": "Nouveau mot de passe",
+    "updateSuccess": "Profil mis à jour avec succès",
+    "passwordUpdateSuccess": "Mot de passe mis à jour avec succès"
+  },
+  "admins": {
+    "editAdmin": "Modifier",
+    "role": "Rôle",
+    "admins": "Administrateurs",
+    "adminsList": "Liste des administrateurs",
+    "addNewAdmin": "Ajouter un administrateur",
+    "createSuccess": "Administrateur créé avec succès",
+    "deleteSuccess": "Administrateur supprimé avec succès",
+    "name": "Nom",
+    "userName": "Nom d'utilisateur",
+    "email": "Email",
+    "password": "Mot de passe",
+    "deleteAdmin": "Supprimer l'administrateur",
+    "deleteConfirm": "Êtes-vous sûr de vouloir supprimer cet administrateur ?"
+  },
+  "roles": {
+    "rolesList": "Liste des rôles",
+    "noRoles": "Aucun rôle",
+    "addNewRole": "Ajouter un rôle",
+    "editRole": "Modifier le rôle",
+    "name": "Nom",
+    "permissions": "Permissions",
+    "selectPermissions": "Sélectionner les permissions",
+    "noPermissions": "Aucune permission",
+    "status": "Statut",
+    "active": "Actif",
+    "deactivate": "Désactiver"
+  },
+  "languagesPage": {
+    "languagesList": "Liste des langues",
+    "addNewLanguage": "Ajouter une nouvelle langue",
+    "editLanguage": "Modifier la langue",
+    "deleteConfirm": "Êtes-vous sûr de vouloir supprimer cette langue ?",
+    "name": "Nom",
+    "code": "Code",
+    "direction": "Direction",
+    "rtl": "Droite à gauche",
+    "ltr": "Gauche à droite",
+    "deleteSuccess": "La langue a été supprimée avec succès",
+    "updateSuccess": "La langue a été mise à jour avec succès",
+    "createSuccess": "La langue a été créée avec succès"
+  },
+  "permissions": {
+    "admin": {
+      "list": "Lister les administrateurs",
+      "create": "Créer un administrateur",
+      "update": "Modifier un administrateur",
+      "delete": "Supprimer un administrateur"
+    },
+    "role": {
+      "list": "Lister les rôles",
+      "create": "Créer un rôle",
+      "update": "Modifier un rôle",
+      "change_status": "Changer le statut du rôle"
+    },
+
+    "client": {
+      "list": "Lister les clients"
+    },
+    "order": {
+      "list": "Lister les commandes",
+      "get": "Voir une commande"
+    },
+    "invoice": {
+      "list": "Lister les factures"
+    },
+    "coupon": {
+      "list": "Lister les coupons",
+      "create": "Créer un coupon"
+    },
+    "ticket": {
+      "list": "Lister les tickets",
+      "update": "Modifier un ticket"
+    },
+    "faq": {
+      "list": "Lister les FAQ",
+      "get": "Voir une FAQ",
+      "create": "Créer une FAQ",
+      "update": "Modifier une FAQ",
+      "delete": "Supprimer une FAQ"
+    },
+
+    "language": {
+      "list": "Lister les langues",
+      "create": "Créer une langue",
+      "update": "Modifier une langue",
+      "delete": "Supprimer une langue"
+    },
+    "media": {
+      "pending_dish_videos": "Vidéos de plats en attente",
+      "change_status": "Changer le statut du média"
+    },
+    "translation": {
+      "list": "Lister les traductions",
+      "update": "Modifier une traduction"
+    },
+    "interest": {
+      "list": "Voir les centres d'intérêt",
+      "create": "Créer un centre d'intérêt",
+      "update": "Modifier un centre d'intérêt",
+      "delete": "Supprimer un centre d'intérêt"
+    },
+    "price_package": {
+      "list": "Voir les forfaits de prix",
+      "get": "Voir les détails d'un forfait",
+      "create": "Créer un forfait de prix",
+      "update": "Modifier un forfait de prix",
+      "delete": "Supprimer un forfait de prix"
+    },
+    "event": {
+      "list": "Voir les événements",
+      "get": "Voir les détails d'un événement",
+      "change_status": "Changer le statut d'un événement"
+    },
+    "payment": {
+      "list": "Voir les paiements",
+      "get": "Voir les détails d'un paiement",
+      "change_status": "Changer le statut d'un paiement"
+    },
+    "withdraw_request": {
+      "list": "Voir les demandes de retrait",
+      "get": "Voir les détails d'une demande de retrait",
+      "change_status": "Changer le statut d'une demande de retrait"
+    },
+    "event_media_print_request": {
+      "list": "Voir les demandes d'impression média",
+      "get": "Voir les détails d'une demande d'impression",
+      "update": "Modifier une demande d'impression",
+      "change_status": "Changer le statut d'une demande d'impression"
+    },
+    "notification_campaign": {
+      "list": "Voir les notifications",
+      "get": "Voir les détails d'une notification",
+      "update": "Modifier une notification",
+      "create": "Créer une notification",
+      "delete": "Supprimer une notification",
+      "send": "Envoyer une notification"
+    }
+  }
+}
